@@ -155,7 +155,7 @@ For more information on what these options do, refer to DPDK and openvswitch doc
 
 10. Run `/usr/bin/ovsdb-tool create` and restart networking or reboot the machine
 
-11. Proceed with ganeti installation as you normally would. The options required to enable dpdk-backed virtual NICs are (non-boolean values are just examples):
+11. Proceed with ganeti installation as you normally would. The options required to enable dpdk-backed virtual NICs are (non-boolean values are just examples, with the exception of nic mode which must be set to `openvswitch-dpdk`):
 ```
   Hypervisor parameters:
     cpu_cores: 4

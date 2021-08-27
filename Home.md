@@ -95,9 +95,6 @@ dpdk-devbind --bind=vfio-pci eno1 && dpdk-devbind --bind=vfio-pci eno2
 # The loopback network interface
 auto lo
 iface lo inet loopback
-# The loopback network interface
-auto lo
-iface lo inet loopback
 
 auto vswitch0
 allow-ovs vswitch0

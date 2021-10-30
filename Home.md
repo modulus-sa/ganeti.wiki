@@ -78,9 +78,8 @@ But current DPDK poll mode driver requires firmware version 7.13.11.0, which doe
 
 6. This ganeti flavour expects some paths to be present for DPDK vhostuserclient sockets creation. Modify the openvswitch systemd service unit to create those:
 ```
-mkdir -p /target/etc/systemd/system/openvswitch-switch.service.d
-echo -e '[Service]\nExecStartPre=-/bin/mkdir /run/openvswitch/vhosts/\nExecStartPre=-/bin/chmod 1755 /run/openvswitch/vhosts/\nExecStartPre=-/bin/chown root:root /run/openvswitch/vhosts/' >> /target/etc/systemd/system/openvswitch-switch.service.d/override.conf
-
+mkdir -p /target/etc/systemd/system/ovs-vswitchd.service.d
+echo -e '[Service]\nExecStartPre=-/bin/mkdir /run/openvswitch/vhosts/\nExecStartPre=-/bin/chmod 1755 /run/openvswitch/vhosts/\nExecStartPre=-/bin/chown root:root /run/openvswitch/vhosts/' >> /target/etc/systemd/system/ovs-vswitchd.service.d/override.conf 
 ```
 
 7. Reboot
